@@ -60,7 +60,8 @@ const Clover: React.FC<CloverProps> = ({ manifestUrls }) => {
 				aria-label="IIIF Viewer"
 			>
 				{selectedManifest ? (
-					<Viewer iiifContent={selectedManifest} options={viewerOptions} />
+					// Clover retains the active canvas when iiifContent changes on an existing viewer.
+					<Viewer key={selectedManifest} iiifContent={selectedManifest} options={viewerOptions} />
 				) : (
 					<p className="text-gray-500 dark:text-gray-400">No manifest selected.</p>
 				)}
