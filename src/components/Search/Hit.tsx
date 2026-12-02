@@ -66,6 +66,8 @@ function TopicBadges({ hit }: { hit: HitProps['hit'] }) {
 export function Hit({ hit, sendEvent }: HitProps) {
 	const pos = (hit as any).__position;
 	const qid = (hit as any).__queryID;
+	const thumbnail = hit.thumbnail?.split('|').map((url) => url.trim()).find(Boolean)
+		|| 'https://placehold.co/600x600.jpg?text=Image+Coming+Soon';
 
 	const handleClick = () => {
 		// Correct order: eventType, payload, eventName
@@ -103,7 +105,7 @@ export function Hit({ hit, sendEvent }: HitProps) {
 				<CardMedia
 					component="img"
 					loading="lazy"
-					image={hit.thumbnail || '/placeholder.png'}
+					image={thumbnail}
 					alt={hit.title || 'No title available'}
 					sx={{
 						height: 180,
@@ -136,7 +138,7 @@ export function Hit({ hit, sendEvent }: HitProps) {
 						objectID={hit.objectID}         // ← use whatever the component expects
 						title={hit.title || 'Untitled'}
 						slug={hit.slug}
-						thumbnail={hit.thumbnail || '/placeholder.png'}
+						thumbnail={thumbnail}
 					/>
 				</Box>
 			</Box>
