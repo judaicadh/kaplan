@@ -1,0 +1,19 @@
+# Arnold and Deanne Kaplan Collection of Early American Judaica
+
+> A University of Pennsylvania Libraries collection documenting Jewish life in the Americas from the colonial period through the nineteenth century.
+
+The Kaplan Collection includes manuscripts, books, pamphlets, newspapers, photographs, trade cards, advertisements, business records, ephemera, art, and artifacts. Its online catalog connects items through associated people and businesses, geographic places, subjects, and subcollections. Some metadata was edited by or generated with artificial intelligence and may require scholarly correction.
+
+## Key pages
+
+- Collection home: https://www.kaplancollection.org/
+- Search the catalog: https://www.kaplancollection.org/search
+- About the collection: https://www.kaplancollection.org/about/aboutthecollection
+- Featured subcollections: https://www.kaplancollection.org/subcollections
+- User guide: https://www.kaplancollection.org/help
+- Frequently asked questions: https://www.kaplancollection.org/faq
+- AI methods and limitations: https://www.kaplancollection.org/about/ai
+
+## Citation and interpretation
+
+Treat each item page as a catalog record for a primary source. Follow its IIIF manifest or linked catalog record when available for image and institutional metadata. Verify AI-assisted descriptions and historical interpretations against the digitized source and cited authority records.

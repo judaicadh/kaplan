@@ -46,14 +46,12 @@ const featured = [
 	}
 ];
 
-const jsonLdHome = {
-	"@context": "https://schema.org",
-	"@graph": [
+const homeGraph = [
 		{
 			"@type": "WebPage",
 			"@id": `${CANON}/#webpage`,
 			"url": `${CANON}/`,
-			"name": "Home - Kaplan Collection of Early American Judaica",
+			"name": "Kaplan Collection of Early American Judaica",
 			"isPartOf": { "@id": `${CANON}#website` },   // ties into BaseLayout site graph
 			"about": { "@id": `${CANON}/#collection` }   // ties into your Collection node
 		},
@@ -67,17 +65,14 @@ const jsonLdHome = {
 				"name": f.name
 			}))
 		}
-	]
-};
+];
 ---
 
 <BaseLayout
-	title="Home - Kaplan Collection of Early American Judaica"
+	title="Kaplan Collection of Early American Judaica"
 	description="The Kaplan Collection documents commercial, social, religious, political, and cultural ties that connected Jews and the general public from the colonial era through the nineteenth century."
+	headGraph={homeGraph}
 >
-	<Fragment slot="headContent">
-		<script type="application/ld+json" is:inline>{JSON.stringify(jsonLdHome)}</script>
-	</Fragment>
 	<!-- Section Content -->
 	<section class="py-4 gap-6 place-items-start dark:bg-gray-900">
 		<div class="content-center grid grid-cols-1 md:grid-cols-2 gap-8 max-w-screen-xl px-4 mx-auto">
@@ -322,6 +317,27 @@ const jsonLdHome = {
 						</a>
 					</div>
 				</div>
+			</div>
+		</div>
+	</section>
+	<section class="border-t border-gray-200 bg-gray-50 py-12 dark:border-gray-800 dark:bg-gray-800/40" aria-labelledby="collection-overview">
+		<div class="mx-auto grid max-w-screen-xl gap-8 px-4 md:grid-cols-3">
+			<div class="md:col-span-1">
+				<h2 id="collection-overview" class="text-2xl font-bold text-gray-900 dark:text-white">What is the Kaplan Collection?</h2>
+			</div>
+			<div class="space-y-6 text-gray-700 dark:text-gray-300 md:col-span-2">
+				<p>The Arnold and Deanne Kaplan Collection of Early American Judaica is a University of Pennsylvania Libraries collection documenting Jewish life in the Americas from the colonial period through the nineteenth century.</p>
+				<div class="grid gap-6 sm:grid-cols-2">
+					<div>
+						<h3 class="font-semibold text-gray-900 dark:text-white">What can I find here?</h3>
+						<p class="mt-2">Search manuscripts, printed works, photographs, ephemera, newspapers, business records, and artifacts connected to everyday, communal, religious, political, and commercial life.</p>
+					</div>
+					<div>
+						<h3 class="font-semibold text-gray-900 dark:text-white">How can I explore it?</h3>
+						<p class="mt-2">Search the catalog or follow linked names, subjects, places, and subcollections to move between related primary sources.</p>
+					</div>
+				</div>
+				<p><a href="/about/aboutthecollection" class="font-semibold text-indigo-700 hover:underline dark:text-indigo-400">Learn about the collection</a> or <a href="/help" class="font-semibold text-indigo-700 hover:underline dark:text-indigo-400">read the user guide</a>.</p>
 			</div>
 		</div>
 	</section>

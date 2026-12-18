@@ -46,7 +46,12 @@ export default defineConfig({
   integrations: [
     react({ experimentalReactChildren: true }),
     icon({ include: { mdi: ["magnify", "account-plus", "account-minus"] } }),
-    sitemap(),
+    sitemap({
+      filter: (page) => {
+        const pathname = page.startsWith("http") ? new URL(page).pathname : page;
+        return !/\/(?:favorites|contact|404)(?:\/|\.|$)/.test(pathname);
+      },
+    }),
     // ❌ Do NOT put netlify() here
     partytown(),
 

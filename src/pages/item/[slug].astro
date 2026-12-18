@@ -56,8 +56,8 @@ const geoLinks = makeLinks(itemData.geography);
 // Canonical host (single source of truth)
 import { SITE_URL } from '../../utils/site';
 const CANON = SITE_URL;
-const websiteId = `${CANON}#website`;
 const orgId = `${CANON}#org`;
+const collectionId = `${CANON}/#collection`;
 
 const itemId = `${CANON}/item/${slug}#item`;
 const itemUrl = `${CANON}/item/${slug}`;
@@ -93,30 +93,51 @@ const placeName = getGeoName(toArray(itemData.geography)[0]);
 // Meta description fallback: many records ship with an empty `description`,
 // which would otherwise leave 16k+ pages with a blank <meta name="description">.
 // Compose something meaningful from the record's own metadata instead.
-const metaDescription =
+const recordDescription =
 	(itemData.description && itemData.description.trim()) ||
 	[
 		itemData.title,
 		placeName ? `— ${typeLabel} from ${placeName}` : `— ${typeLabel}`,
 		`in the ${itemData.collection || 'Arnold & Deanne Kaplan Collection of Early American Judaica'}.`
 	].filter(Boolean).join(' ');
+const metaDescription = recordDescription.length > 160
+	? `${recordDescription.slice(0, 157).replace(/\s+\S*$/, '')}…`
+	: recordDescription;
+
+// Schema.org dates should use ISO syntax. Preserve searchable human-readable
+// dates in the page, but only expose dates that can be normalized safely.
+const rawDate = String(itemData.dateC || itemData.date1 || '').trim();
+const usDateMatch = rawDate.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+const schemaDate = usDateMatch
+	? `${usDateMatch[3]}-${usDateMatch[1].padStart(2, '0')}-${usDateMatch[2].padStart(2, '0')}`
+	: /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(rawDate) ? rawDate : undefined;
 
 // Build item node and page graph
 const itemNode = {
 	'@type': getSchemaType(itemData.type || 'CreativeWork'),
 	'@id': itemId,
 	name: itemData.title,
-	description: metaDescription,
+	description: recordDescription,
 	url: itemUrl,
 	mainEntityOfPage: itemUrl,
-	isPartOf: { '@id': websiteId },
+	isPartOf: { '@id': collectionId },
 	publisher: { '@id': orgId },
 	...(itemData.thumbnail ? { image: [itemData.thumbnail], thumbnailUrl: itemData.thumbnail } : {}),
-	...(authors.length ? { author: authors } : {}),
+	...(authors.length ? { contributor: authors } : {}),
 	...(placeNodes.length ? { spatialCoverage: placeNodes.map(p => ({ '@id': p['@id'] })) } : {}),
 	// keywords can be array or comma-string; array is fine:
 	...(subjectLinks.length ? { keywords: subjectLinks.map(s => s.name) } : {}),
-	inLanguage: itemData.language || 'en'
+	inLanguage: itemData.language || 'en',
+	...(schemaDate ? { dateCreated: schemaDate } : {}),
+	...(itemData.id ? { identifier: itemData.id } : {}),
+	...(manifestUrls.length ? {
+		subjectOf: manifestUrls.map((contentUrl) => ({
+			'@type': 'DataDownload',
+			name: 'IIIF Presentation manifest',
+			contentUrl,
+			encodingFormat: 'application/ld+json'
+		}))
+	} : {})
 };
 
 const breadcrumb = {

@@ -37,7 +37,9 @@ const siteGraph = [
     "@type": "WebSite",
     "@id": websiteId,
     name: siteName,
+    alternateName: "Kaplan Collection",
     url: siteUrl,
+    inLanguage: "en",
     publisher: { "@id": orgId },
     potentialAction: {
       "@type": "SearchAction",
@@ -49,16 +51,28 @@ const siteGraph = [
     "@type": "Organization",
     "@id": orgId,
     name: orgName,
-    url: BASE
+    url: "https://judaicadhpenn.org/",
+    parentOrganization: {
+      "@type": "CollegeOrUniversity",
+      name: "University of Pennsylvania",
+      url: "https://www.upenn.edu/"
+    }
   },
   {
     "@type": "Collection",
     "@id": collectionId,
     name: siteName,
+    alternateName: "Kaplan Collection of Early American Judaica",
     url: siteUrl,
     description: siteDescription,
     isPartOf: { "@id": websiteId },
-    publisher: { "@id": orgId }
+    publisher: { "@id": orgId },
+    about: [
+      "American Jewish history",
+      "Atlantic Jewish history",
+      "Judaica Americana",
+      "Jewish material culture"
+    ]
   }
 ];
 
@@ -68,4 +82,4 @@ const structuredData = {
   "@graph": [...siteGraph, ...graph]
 };
 ---
-<script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+<script type="application/ld+json" is:inline set:html={JSON.stringify(structuredData)} />

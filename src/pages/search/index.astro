@@ -6,9 +6,7 @@ const CANON = "https://www.kaplancollection.org";
 const description =
 	"Search the Arnold and Deanne Kaplan Collection of Early American Judaica";
 
-const jsonLdSearch = {
-	"@context": "https://schema.org",
-	"@graph": [
+const searchGraph = [
 		{
 			"@type": "WebPage",
 			"@id": `${CANON}/search#webpage`,
@@ -17,23 +15,10 @@ const jsonLdSearch = {
 			description,
 			isPartOf: { "@id": `${CANON}#website` },
 			about: { "@id": `${CANON}/#collection` }
-		},
-		{
-			"@type": "SearchAction",
-			"@id": `${CANON}/#search-action`,
-			target: `${CANON}/search?q={search_term_string}`,
-			"query-input": "required name=search_term_string"
 		}
-	]
-};
+];
 ---
 
-<BaseLayout title="Search" description={description}>
-	<Fragment slot="headContent">
-		<script type="application/ld+json" is:inline>
-			{JSON.stringify(jsonLdSearch)}
-		</script>
-	</Fragment>
-
+<BaseLayout title="Search the Collection" description={description} headGraph={searchGraph}>
 	<App client:only="react" />
 </BaseLayout>

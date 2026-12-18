@@ -124,7 +124,7 @@ const pageGraph = [
 		url: `${CANON}/subject/${slug}`,
 		inDefinedTermSet: { "@id": termSetId },
 		isPartOf: { "@id": websiteId },
-		...(sameAs ? { sameAs } : {})
+		...(sameAs.length ? { sameAs } : {})
 	},
 	{
 		"@type": "ItemList",
@@ -144,7 +144,7 @@ const pageGraph = [
 ];
 
 const description = listUrls.length
-	? `Explore ${listUrls.length} item${listUrls.length===1?'':'s'} tagged with “${name}”.`
+	? `Browse ${listUrls.length} primary-source item${listUrls.length===1?'':'s'} about ${name} in the Kaplan Collection of Early American Judaica.`
 	: `No items currently tagged with “${name}”.`;
 
 ---

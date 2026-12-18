@@ -4,6 +4,7 @@ import Nav from '../components/Layout/Nav.astro';
 import Footer from '../components/Layout/Footer.astro';
 import { SEO } from "astro-seo";
 import HeadMeta from "../components/Layout/HeadMeta.astro";
+import { SITE_URL, SITE_NAME, SITE_ORG, SITE_DESCRIPTION } from "../utils/site";
 
 // Google Analytics (gtag.js) loaded via Partytown (offloaded to a web worker).
 const GTM_ID = "GTM-PQRJQQNM";
@@ -19,19 +20,18 @@ const gtagSnippet = `
 
 // Single source of truth for site constants
 const SITE = {
-	baseUrl: "https://www.kaplancollection.org",
+	baseUrl: SITE_URL,
 	sectionBase: "/",
-	name: "Arnold & Deanne Kaplan Collection of Early American Judaica",
-	org: "Judaica Digital Humanities at the University of Pennsylvania Libraries",
-	defaultDescription:
-		"Discover prints, manuscripts, ephemera, newspapers, and artifacts documenting early American and Atlantic Jewish life.",
+	name: SITE_NAME,
+	org: SITE_ORG,
+	defaultDescription: SITE_DESCRIPTION,
 	defaultOgImage: "/images/kaplan_logo.png",
 	twitterCreator: "@upennlib",
 };
 
 // Props + computed URLs (for <SEO />)
 const {
-	title = SITE.name,
+	title: suppliedTitle = SITE.name,
 	description = SITE.defaultDescription,
 	ogImage = SITE.defaultOgImage,
 	ogType = "website",
@@ -40,9 +40,16 @@ const {
 	headGraph = []   // <- pages provide an array of nodes, not a whole object
 } = Astro.props;
 
+// Keep titles descriptive while avoiding repeated branding on pages that
+// already include the collection name.
+const title = suppliedTitle === SITE.name || /Kaplan Collection/i.test(suppliedTitle)
+	? suppliedTitle
+	: `${suppliedTitle} | Kaplan Collection`;
+
 const baseUrl = Astro.site?.href ?? SITE.baseUrl;
 const pathname = Astro.url.pathname;
-const url = new URL(pathname, baseUrl).toString();
+const canonicalPath = pathname === "/" ? "/" : pathname.replace(/\/+$/, "");
+const url = new URL(canonicalPath, baseUrl).toString();
 const absoluteOg = ogImage.startsWith("http") ? ogImage : new URL(ogImage, baseUrl).toString();
 ---
 
@@ -72,10 +79,18 @@ const absoluteOg = ogImage.startsWith("http") ? ogImage : new URL(ogImage, baseU
 	<SEO
 		title={title}
 		description={description}
+		canonical={url}
 		noindex={noindex}
 		openGraph={{ basic: { title, type: ogType, image: absoluteOg, url }, optional: { siteName: SITE.name } }}
 		twitter={{ creator: SITE.twitterCreator, card: "summary_large_image", title, description, image: absoluteOg, imageAlt: "Kaplan Collection preview image" }}
-		extend={{ link: [{ rel: "canonical", href: url }, { rel: "icon", href: "/favicon.ico" }], meta: [{ name: "theme-color", content: "#ffffff" }] }}
+		extend={{
+			link: [{ rel: "icon", href: "/favicon.ico" }],
+			meta: [
+				{ name: "theme-color", content: "#ffffff" },
+				{ name: "googlebot", content: "max-snippet:-1, max-image-preview:large, max-video-preview:-1" },
+				{ name: "referrer", content: "strict-origin-when-cross-origin" }
+			]
+		}}
 	/>
 
 	<!-- still allow pages to add extra <head> tags if needed -->
