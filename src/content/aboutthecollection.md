@@ -33,21 +33,21 @@ through open-access digitization.
 
 <!-- Image Strip -->
 <div class="flex justify-center gap-4 mt-6">
-    <a href="../item/p3014v" target="_blank" rel="noopener">
+    <a href="/item/levytype-company-portrait-of-hyman-gratz-e040f828" target="_blank" rel="noopener">
         <img class="w-32 h-auto" title="Hyman Gratz" alt="Hyman Gratz"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/6c1f75893a40f4e8c2f914306d4610e2.png" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/3d07044a-fd60-481b-b6fe-c1af652998cf/preview" />
     </a>
-    <a href="../item/p31d6q" target="_blank" rel="noopener">
+    <a href="/item/billhead-fechheimer-karpeles-co-cincinnati-ohio-may-bdce6f7a" target="_blank" rel="noopener">
         <img class="w-32 h-auto" title="Fechheimer, Karpeles and Co." alt="Fechheimer, Karpeles and Co."
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/22ab81940805ace5b568c0924e473196.png" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/6e71944b-29f1-4436-87c8-4723c943d528/preview" />
     </a>
-    <a href="../item/p30v89h03" target="_blank" rel="noopener">
+    <a href="/item/trade-card-for-morris-gross-clothier-67482419" target="_blank" rel="noopener">
         <img class="w-32 h-auto" title="Morris Gross, Clothier" alt="Morris Gross, Clothier"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/b46f01cd354568f8782264641d32aa14.png" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/fb9e459e-d97f-4066-939d-3e0273cae14b/preview" />
     </a>
-    <a href="../item/p32t65" target="_blank" rel="noopener">
+    <a href="/item/two-prints-judah-p-benjamin-and-confederate-c02f7e27" target="_blank" rel="noopener">
         <img class="w-32 h-auto" title="Judah P. Benjamin" alt="Judah P. Benjamin"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/d5a35f3822dd668d0e272abc6d01e612.png" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/31c48b18-dd1f-4004-b832-1acb39ed9798/preview" />
     </a>
 </div>
 
@@ -78,21 +78,21 @@ through open-access digitization.
 
 <!-- Second Image Strip -->
 <div class="flex justify-center gap-4 mt-6">
-    <a href="../item/p31c1tm5w" target="_blank" rel="noopener">
+    <a href="/item/trade-card-levi-strauss-co-seven-pocket-30d9ebb0" target="_blank" rel="noopener">
         <img class="w-32 h-auto" title="Levi Strauss" alt="Levi Strauss"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/7468cced663e0ab190f42c94a16c8044.png" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/710c0a47-cad2-4982-9806-9bf4c7abcf12/preview" />
     </a>
-    <a href="../item/p3611k" target="_blank" rel="noopener">
+    <a href="/item/billhead-of-einstein-brothers-bourbon-whiskies-cleveland-5f9e1ff0" target="_blank" rel="noopener">
         <img class="w-32 h-auto" title="Einstein Brothers" alt="Einstein Brothers"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/658a0d1679fafcf4922a2e5034432d80.png" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/955b8ab5-181e-40b1-85af-0d70a815fde2/preview" />
     </a>
-    <a href="../item/p3tb0xx24" target="_blank" rel="noopener">
+    <a href="/item/trade-card-for-jacobs-bernstein-clothiers-b6de2cc1" target="_blank" rel="noopener">
         <img class="w-32 h-auto" title="Jacobs & Bernstein" alt="Jacobs & Bernstein"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/a47bd9335924b45c6af49d023211e094.png" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/35d0ca8d-3f31-4e86-ab87-7ec38021e8cd/preview" />
     </a>
-    <a href="../item/p31x2c" target="_blank" rel="noopener">
+    <a href="/item/billhead-henry-levie-baltimore-maryland-april-13-b9cf8a95" target="_blank" rel="noopener">
         <img class="w-32 h-auto" title="Henry Levie" alt="Henry Levie"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/4589303c2e75f41705a790a8c6811f18.png" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/89430923-19cd-4a78-8c58-5fd99cf30d4f/preview" />
     </a>
 </div>
 
@@ -107,21 +107,21 @@ through open-access digitization.
     of 3-D glasses. </p>
 
 <div class="flex justify-center gap-4 mt-6">
-    <a href="../item/p35h7bz9d" target="_blank" rel="noopener">
+    <a href="/item/carte-de-visite-portrait-of-david-nunes-ca98d137" target="_blank" rel="noopener">
         <img class="w-32 h-auto" title="Carvalho, David Nunes" alt="Carvalho, David Nunes"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/4050400646b92f188a82867a0c6c9602.png" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/32e736e4-2b1b-430f-aa5d-d7039e87465d/preview" />
     </a>
-    <a href="../item/p36b22" target="_blank" rel="noopener">
+    <a href="/item/carte-de-visite-photograph-of-libby-prison-b6144cfc" target="_blank" rel="noopener">
         <img class="w-32 h-auto" title="Libby Prison, Richmond" alt="Libby Prison"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/ee757deb71080e25a8379dcb50f2e9d1.png" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/b0174f05-e799-4d97-b0d7-1ed9a77efe6d/preview" />
     </a>
-    <a href="../item/p3rb6w70f" target="_blank" rel="noopener">
+    <a href="/item/carte-de-visite-photograph-of-a-stone-196397cf" target="_blank" rel="noopener">
         <img class="w-32 h-auto" title="American-Jewish stone cutter" alt="American-Jewish stone cutter"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/4857cbb947fb78b47f5418627782ad9f.png" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/e8f760d8-d5e5-4df2-9333-8a18fec28d16/preview" />
     </a>
-    <a href="../item/p3zs2kj4h" target="_blank" rel="noopener">
+    <a href="/item/stereoscopic-photograph-of-first-national-bank-philadelphia-c128e91e" target="_blank" rel="noopener">
         <img class="w-32 h-auto" title="Stereograph, Philadelphia, PA" alt="Stereograph, Philadelphia"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/22bad192272b0df53db3a795e4e53904.png" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/cfaf12cf-35ef-4715-bdbe-dd4ea0f99bab/preview" />
     </a>
 </div>
 <p class="text-gray-700 leading-relaxed">
@@ -161,25 +161,25 @@ through open-access digitization.
 
 <!-- Image Strip -->
 <div class="flex justify-center gap-4 mt-6">
-    <a href="../item/p3c24m" target="_blank" rel="noopener">
+    <a href="https://digitalcollections.library.upenn.edu/items/b2a06f38-bdd9-4809-89ff-7c2caeebbb7a" target="_blank" rel="noopener">
         <img class="w-32 h-auto"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/3997d64872deb3b322a2b709acce62ef.png"
-                 alt="Image 1" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/b2a06f38-bdd9-4809-89ff-7c2caeebbb7a/preview"
+                 alt="United States military commission, 1793" />
     </a>
-    <a href="../item/p3nq9j" target="_blank" rel="noopener">
+    <a href="/item/carte-de-visite-photograph-of-henry-benjamin-2b2ab258" target="_blank" rel="noopener">
         <img class="w-32 h-auto"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/c79bb8a10ded357c1a283e42a582d4f9.png"
-                 alt="Image 2" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/ff45bb89-1d63-4068-b7ec-d8859230c604/preview"
+                 alt="Carte-de-Visite Photograph of Henry Benjamin Nones" />
     </a>
-    <a href="../item/p35v2x" target="_blank" rel="noopener">
+    <a href="/item/certificate-of-service-55th-regiment-3rd-brigade-7ed83675" target="_blank" rel="noopener">
         <img class="w-32 h-auto"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/426977a3bd2020704c1013ed1a9a43f0.png"
-                 alt="Image 3" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/f8241eb1-7608-4a53-9e8c-0afcf1303405/preview"
+                 alt="Certificate of Service, 55th Regiment, 3rd Brigade, 1st Division, New York State Militia, January 8, 1860" />
     </a>
-    <a href="../item/p3707wq4x" target="_blank" rel="noopener">
+    <a href="/item/trade-card-j-a-joel-co-military-a59ab0c9" target="_blank" rel="noopener">
         <img class="w-32 h-auto"
-                 src="http://kaplan.exhibits.library.upenn.edu/files/original/713241bb859400b0a639296ee8d6c09a.png"
-                 alt="Image 4" />
+                 src="https://digitalrepository.library.upenn.edu/v1/items/486c51a4-3d42-423b-ba43-027eb087ef82/preview"
+                 alt="Trade Card: J. A. Joel &amp; Co., Military and Society Goods, New York City" />
     </a>
 </div>
 
