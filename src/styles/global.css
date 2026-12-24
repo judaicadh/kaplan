@@ -48,3 +48,17 @@ html.dark { @apply bg-gray-900; }
     h1, h2, h3, h4, h5, h6, p, span, body {
         font-family: 'Frank Ruhl Libre Variable', serif;
     }
+
+/* Long-form text rendered from Markdown */
+.longform { color: #374151; font-size: 1.125rem; line-height: 1.75; }
+.longform h1 { color: #111827; font-size: 2.25rem; font-weight: 700; line-height: 1.2; margin-bottom: 1.5rem; }
+.longform h2 { color: #111827; font-size: 1.5rem; font-weight: 700; line-height: 1.3; margin-top: 3rem; margin-bottom: 1rem; padding-top: 1.5rem; border-top: 1px solid #e5e7eb; }
+.longform h3 { color: #111827; font-size: 1.25rem; font-weight: 600; line-height: 1.4; margin-top: 2rem; margin-bottom: 0.75rem; }
+.longform p { margin-bottom: 1.25rem; }
+.longform ul { list-style: disc; padding-left: 1.5rem; margin-bottom: 1.25rem; }
+.longform li { margin-bottom: 0.5rem; }
+.longform li::marker { color: #4f46e5; }
+.longform strong { font-weight: 700; }
+html.dark .longform { color: #d1d5db; }
+html.dark .longform :is(h1, h2, h3) { color: #f9fafb; }
+html.dark .longform h2 { border-top-color: #374151; }
