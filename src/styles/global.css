@@ -62,3 +62,18 @@ html.dark { @apply bg-gray-900; }
 html.dark .longform { color: #d1d5db; }
 html.dark .longform :is(h1, h2, h3) { color: #f9fafb; }
 html.dark .longform h2 { border-top-color: #374151; }
+.longform p a { color: #4f46e5; text-decoration: underline; text-underline-offset: 2px; }
+html.dark .longform p a { color: #a5b4fc; }
+.longform h2 { clear: both; }
+.longform .lead-image { display: block; width: 15rem; margin: 0 auto 1.5rem; border-radius: 0.5rem; }
+.longform .image-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+.longform .image-strip a { display: flex; align-items: center; justify-content: center; height: 12rem; padding: 0.75rem; background: #f3f4f6; border-radius: 0.5rem; }
+.longform .image-strip a:hover { background: #e0e7ff; }
+.longform .image-strip img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.longform .pullquote { margin: 2rem 0; padding-left: 1.25rem; border-left: 4px solid #4f46e5; color: #111827; font-size: 1.25rem; font-style: italic; }
+html.dark .longform .pullquote { color: #f9fafb; }
+html.dark .longform .image-strip a { background: #1f2937; }
+@media (min-width: 640px) {
+    .longform .lead-image { float: right; margin: 0.5rem 0 1rem 2rem; }
+    .longform .image-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

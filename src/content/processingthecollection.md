@@ -26,14 +26,14 @@ a field of study in time and space, i.e., temporally and geographically, through
 In the course of their lives collecting together, the Kaplans acquired many items that today are outside the temporal
 and geographical scope of their core collecting focus on pre-mass migration American Jewish history. To sharpen the
 intellectual parameters and historical character of the collection of early American Judaica (the core collection),
-Arnold Kaplan has tirelessly reviewed every item he original donated. His main criteria for removal of items from the
+Arnold Kaplan has tirelessly reviewed every item he originally donated. His main criteria for removal of items from the
 core collection were:
 
 * items of Judaica Americana too late to be included in the core collection of early American Judaica;
 * items of Judaica not related to American Jewish history at all;
-* items originally thought to be Judaica, but later discovered not to be, such as documents relating to David Kaufmann,
-the Texas politician and U.S. Congressional representative. After thoroughly researching the matter, Mr, Kaplan
-conclusively determined that Kaufman in fact was not Jewish which is the the current scholarly consensus.
+* items originally thought to be Judaica, but later discovered not to be, such as documents relating to David Kaufman,
+the Texas politician and U.S. Congressional representative. After thoroughly researching the matter, Mr. Kaplan
+conclusively determined that Kaufman in fact was not Jewish which is the current scholarly consensus.
 
 The Kaplan Collection of Early American Judaica is now discoverable online and viewable in its entirety in Colenda, the
 Penn Libraries’ secure digital image repository. The online “Early Kaplan” collection does NOT include thousands of
@@ -52,7 +52,7 @@ American Judaica collection, therefore, and in contrast to the Kaplan “Early�
 items that date from after 1890.
 
 **Exceptions:** there are important exceptions to this core collection periodization which are important to keep in mind
-when searching and viewing the ‘early” Kaplan collection. Some documents from the American Far West which date from the
+when searching and viewing the “early” Kaplan collection. Some documents from the American Far West which date from the
 1890s are considered and included as part of the “early” Kaplan Collection in that they still are seen as belonging to a
 pioneer experience of Jewish settlement.
 
