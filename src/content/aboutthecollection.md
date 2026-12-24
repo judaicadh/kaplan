@@ -3,31 +3,33 @@
 <img class="w-60 float-right  rounded-lg shadow-lg" src="../public/images/kaplan_logo.png" alt="Kaplan Collection" />
 
 <p class="text-gray-500 text-base leading-relaxed mb-6">
-The Penn Libraries holds the Arnold and Deanne Kaplan Collection of Early American Judaica, a
-collection of 13,000+ items (and counting), valued in excess of $12 million. It is the most
-important private collection of its kind, documenting the social and economic development of
-early Jewish life in the Western Hemisphere. The core of the Kaplan Collection covers the period
-before mass Jewish migration to the Americas in the late 1880s.
+The Arnold and Deanne Kaplan Collection of Early American Judaica at <a href="https://www.library.upenn.edu/collections/notable-collections/arnold-and-deanne-kaplan">Penn Libraries</a> is the preeminent repository documenting Jewish commercial, social, religious, and
+cultural life in the Western Hemisphere from the sixteenth through the nineteenth centuries. Over
+nearly four decades of dedicated collecting, Arnold and Deanne Kaplan assembled more than 11,000
+primary-source artifacts, including the largest private collection of Isaac Leeser materials. In
+2012, they donated the entire collection, then valued at $12 million, to the University of
+Pennsylvania.
+</p>
+
+<p class="text-gray-500 text-base leading-relaxed mb-6">
+Today, the collection has grown to more than 15,000 artifacts. Its holdings range from Inquisition
+records, among them a papal bull printed in Spanish in Mexico City circa the 1570s that formally
+introduced the Inquisition to Latin America, to mercantile ledgers from the eighteenth-century
+Atlantic world, ritual objects such as kiddush cups and ketubot, and original portraits dating back
+to the 1700s.
+</p>
+
+<p class="text-gray-500 text-base leading-relaxed mb-6">
+The Kaplans' philanthropy extends well beyond the holdings themselves. They established the world's
+first endowed curatorship in Judaica digital humanities, funded research fellowships, supported
+ongoing acquisitions, and made the collection freely available to scholars and the public worldwide
+through open-access digitization.
 </p>
 
 <div class="hidden lg:block">
 </div>
 
 ## The Early American Judaica Collection
-
-<p class="text-gray-700 leading-relaxed">
-    The Arnold and Deanne Kaplan Collection of Early American Judaica, donated to the University of
-    Pennsylvania Libraries in 2012 by the Kaplans, and growing each year, teaches us about the everyday
-    lives, families, businesses, communal institutions, religious organizations, voluntary associations,
-    and political circumstances of Jewish life throughout the western hemisphere over four centuries. It
-    provides a unique window into the changing character of colonial life and culture around the Atlantic
-    world and within the United States. It documents changing perceptions and experiences of new worlds of
-    space and time, not only from the perspective of its Jewish colonists and citizens but also in the
-    context of the larger societies in which they have lived. The collection, in short, is more than the
-    sum of its parts. It is the constellation of unlimited potential connections among its many pieces
-    from the time of colonial settlement in the sixteenth century into the era of mass migration at the
-    end of the 19th century.
-</p>
 
 <!-- Image Strip -->
 <div class="flex justify-center gap-4 mt-6">
