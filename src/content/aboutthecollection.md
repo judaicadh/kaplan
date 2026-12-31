@@ -51,8 +51,8 @@ through open-access digitization.
 ## A Collection Unlike Any Other
 
 <p>
-    The Kaplans’ core collecting focus over the last half-century has been on the evolution of Jewish
-    business life in the Americas. So, for example, early cartographic evidence in the collection marks
+    The Kaplans’ core collecting focus over the last half-century has been on the social history of Jewish
+    life in the Americas, including how Jewish families and communities earned a living. So, for example, early cartographic evidence in the collection marks
     colonial Jewish plantations in Surinam and the Caribbean as well as merchant activity in Atlantic port
     cities throughout the western hemisphere. Unique financial records reveal the trading activities
     of Jewish family businesses during the 18th and 19th centuries. Manuscript ledgers and correspondence
